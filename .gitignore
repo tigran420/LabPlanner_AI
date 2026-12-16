@@ -53,3 +53,12 @@ Thumbs.db
 *.stage*.bak
 *.zip
 *.tmp
+
+# Temporary stage snapshots
+/LabPlanner_AI_stage*/
+/labplanner_frontend/
+/frontend/labplanner_frontend/
+
+# Local backup files
+*.bak
+*.stage*.bak
