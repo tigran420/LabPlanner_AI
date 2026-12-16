@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Node.js
+node_modules/
+dist/
+build/
+.npm/
+
+# Uploaded materials and user files
+**/storage/materials/*
+!**/storage/materials/.gitkeep
+
+# MongoDB dumps and local databases
+dump/
+mongodb-dump/
+*.bson
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs
+*.log
+logs/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Backups and temporary archives
+*.bak
+*.stage*.bak
+*.zip
+*.tmp

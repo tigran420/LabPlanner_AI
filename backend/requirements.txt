@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pymongo>=4.19,<5
+pydantic-settings
+python-multipart
+python-docx
+pypdf
+openpyxl
+python-dotenv
+httpx
+
